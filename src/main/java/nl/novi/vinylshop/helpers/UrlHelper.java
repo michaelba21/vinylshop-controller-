@@ -24,8 +24,7 @@ public class UrlHelper {
     public URI getCurrentUrl() {
         return convertToURI(getCurrentUrlString());
     }
-
-    public URI getCurrentUrlWithId(Long id) {
+ public URI getCurrentUrlWithId(Long id) {
         return convertToURI(getCurrentUrlString(id));
     }
 

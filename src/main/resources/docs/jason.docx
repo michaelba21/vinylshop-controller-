@@ -1,0 +1,97 @@
+{
+  "info": {
+    "name": "VinylShop Genre API",
+    "description": "API voor het beheren van muziekgenres in de VinylShop",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Alle genres ophalen",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/genres",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["genres"]
+        }
+      }
+    },
+    {
+      "name": "Genre op ID ophalen",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/genres/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["genres", "1"]
+        }
+      }
+    },
+    {
+      "name": "Nieuw genre aanmaken",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Classical\",\n  \"description\": \"Klassieke muziek uit verschillende periodes\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/genres",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["genres"]
+        }
+      }
+    },
+    {
+      "name": "Genre bijwerken",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Rock Music\",\n  \"description\": \"Alle soorten rock muziek\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/genres/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["genres", "1"]
+        }
+      }
+    },
+    {
+      "name": "Genre verwijderen",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/genres/2",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["genres", "2"]
+        }
+      }
+    }
+  ]
+}
